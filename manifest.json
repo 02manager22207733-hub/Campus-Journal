@@ -1,0 +1,11 @@
+{
+  "name": "校園手帳",
+  "short_name": "校園手帳",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf0f0",
+  "theme_color": "#ffc2d2",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
